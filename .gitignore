@@ -1,0 +1,20 @@
+# Ignore everything
+*
+
+# Allow root-level directory
+!*/
+
+# Allow required files
+!/README.md
+!/MCSA_Project_Documentation.md
+!/MCSA_Project_Documentation.pdf
+!/ITI_local_Infrastructure_Topology.png
+
+# Allow image directories and everything inside them
+!/images/
+!/images/**
+!/new-images/
+!/new-images/**
+
+# Allow this file
+!/.gitignore
